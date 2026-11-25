@@ -1,0 +1,152 @@
+
+Date,Category,Description,Amount
+2026-01-01,Food,Lunch,150
+2026-01-02,Travel,Bus fare,50
+2026-01-03,Shopping,Clothes,1200
+2026-01-04,Food,Dinner,250
+2026-01-05,Travel,Train ticket,300
+2026-01-06,Entertainment,Movie,400
+2026-01-07,Food,Groceries,600
+2026-01-08,Shopping,Accessories,500
+2026-01-09,Travel,Cab,250
+2026-01-10,Entertainment,Game,200
+2026-01-11,Food,Breakfast,100
+2026-01-12,Education,Books,450
+2026-01-13,Travel,Auto fare,80
+2026-01-14,Food,Snacks,120
+2026-01-15,Shopping,Shoes,1800
+2026-01-16,Bills,Electricity bill,950
+2026-01-17,Food,Lunch,180
+2026-01-18,Travel,Bus fare,50
+2026-01-19,Entertainment,Concert,1200
+2026-01-20,Education,Online course,1500
+2026-01-21,Food,Dinner,220
+2026-01-22,Shopping,T-shirt,700
+2026-01-23,Travel,Train ticket,350
+2026-01-24,Bills,Mobile recharge,299
+2026-01-25,Food,Groceries,750
+2026-01-26,Health,Medicine,350
+2026-01-27,Travel,Cab,300
+2026-01-28,Entertainment,Movie,350
+2026-01-29,Food,Breakfast,90
+2026-01-30,Bills,Internet bill,699
+2026-01-31,Shopping,Watch,2200
+2026-02-01,Food,Lunch,160
+2026-02-02,Travel,Bus fare,60
+2026-02-03,Education,Notebook,180
+2026-02-04,Food,Dinner,280
+2026-02-05,Shopping,Jeans,1400
+2026-02-06,Travel,Train ticket,320
+2026-02-07,Entertainment,Movie,450
+2026-02-08,Food,Groceries,800
+2026-02-09,Bills,Electricity bill,1100
+2026-02-10,Travel,Cab,280
+2026-02-11,Health,Doctor visit,600
+2026-02-12,Food,Snacks,130
+2026-02-13,Shopping,Bag,950
+2026-02-14,Entertainment,Restaurant outing,850
+2026-02-15,Travel,Auto fare,100
+2026-02-16,Education,Online course,1200
+2026-02-17,Food,Breakfast,110
+2026-02-18,Bills,Mobile recharge,299
+2026-02-19,Travel,Bus fare,50
+2026-02-20,Food,Lunch,190
+2026-02-21,Shopping,Headphones,1600
+2026-02-22,Entertainment,Game,300
+2026-02-23,Food,Dinner,260
+2026-02-24,Health,Medicine,420
+2026-02-25,Travel,Train ticket,400
+2026-02-26,Bills,Internet bill,699
+2026-02-27,Food,Groceries,650
+2026-02-28,Shopping,Accessories,550
+2026-03-01,Food,Breakfast,120
+2026-03-02,Travel,Bus fare,50
+2026-03-03,Education,Books,600
+2026-03-04,Food,Lunch,170
+2026-03-05,Shopping,Shoes,2100
+2026-03-06,Travel,Cab,350
+2026-03-07,Entertainment,Movie,400
+2026-03-08,Food,Dinner,300
+2026-03-09,Bills,Electricity bill,1050
+2026-03-10,Health,Medicine,500
+2026-03-11,Travel,Train ticket,350
+2026-03-12,Food,Groceries,900
+2026-03-13,Shopping,Clothes,1300
+2026-03-14,Entertainment,Restaurant outing,700
+2026-03-15,Education,Online course,1800
+2026-03-16,Food,Snacks,150
+2026-03-17,Travel,Auto fare,90
+2026-03-18,Bills,Mobile recharge,299
+2026-03-19,Food,Breakfast,100
+2026-03-20,Shopping,Watch,2500
+2026-03-21,Travel,Bus fare,60
+2026-03-22,Health,Doctor visit,800
+2026-03-23,Food,Lunch,200
+2026-03-24,Entertainment,Game,350
+2026-03-25,Travel,Cab,320
+2026-03-26,Bills,Internet bill,699
+2026-03-27,Food,Dinner,270
+2026-03-28,Shopping,T-shirt,650
+2026-03-29,Education,Notebook,250
+2026-03-30,Food,Groceries,750
+2026-03-31,Entertainment,Movie,450
+2026-04-01,Food,Breakfast,110
+2026-04-02,Travel,Bus fare,50
+2026-04-03,Shopping,Jeans,1500
+2026-04-04,Food,Lunch,180
+2026-04-05,Health,Medicine,450
+2026-04-06,Travel,Train ticket,380
+2026-04-07,Entertainment,Movie,500
+2026-04-08,Food,Groceries,850
+2026-04-09,Bills,Electricity bill,1200
+2026-04-10,Education,Books,700
+2026-04-11,Travel,Cab,300
+2026-04-12,Food,Dinner,240
+2026-04-13,Shopping,Bag,1100
+2026-04-14,Entertainment,Restaurant outing,900
+2026-04-15,Travel,Auto fare,100
+2026-04-16,Food,Snacks,140
+2026-04-17,Bills,Mobile recharge,299
+2026-04-18,Health,Doctor visit,750
+2026-04-19,Food,Lunch,190
+2026-04-20,Shopping,Headphones,1800
+2026-04-21,Travel,Bus fare,60
+2026-04-22,Education,Online course,2000
+2026-04-23,Food,Dinner,290
+2026-04-24,Entertainment,Game,400
+2026-04-25,Bills,Internet bill,699
+2026-04-26,Food,Groceries,950
+2026-04-27,Shopping,Accessories,800
+2026-04-28,Travel,Train ticket,420
+2026-04-29,Health,Medicine,380
+2026-04-30,Food,Breakfast,120
+2026-05-01,Food,Lunch,200
+2026-05-02,Travel,Bus fare,60
+2026-05-03,Shopping,Clothes,1600
+2026-05-04,Education,Books,550
+2026-05-05,Food,Dinner,300
+2026-05-06,Entertainment,Movie,450
+2026-05-07,Bills,Electricity bill,1150
+2026-05-08,Travel,Cab,350
+2026-05-09,Food,Groceries,900
+2026-05-10,Health,Medicine,500
+2026-05-11,Shopping,Shoes,2300
+2026-05-12,Travel,Train ticket,400
+2026-05-13,Food,Breakfast,130
+2026-05-14,Entertainment,Restaurant outing,1000
+2026-05-15,Bills,Mobile recharge,299
+2026-05-16,Education,Online course,1700
+2026-05-17,Food,Snacks,160
+2026-05-18,Travel,Auto fare,100
+2026-05-19,Shopping,Watch,2600
+2026-05-20,Food,Lunch,220
+2026-05-21,Health,Doctor visit,650
+2026-05-22,Entertainment,Game,350
+2026-05-23,Travel,Bus fare,50
+2026-05-24,Bills,Internet bill,699
+2026-05-25,Food,Dinner,280
+2026-05-26,Shopping,Bag,1200
+2026-05-27,Education,Notebook,300
+2026-05-28,Food,Groceries,850
+2026-05-29,Travel,Cab,320
+2026-05-30,Entertainment,Movie,500
