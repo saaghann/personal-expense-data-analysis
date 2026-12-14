@@ -9,7 +9,7 @@ A beginner-friendly data analysis project using Python, Pandas, and Matplotlib t
 - Checks missing values and duplicate records
 - Calculates total expenses by category
 - Analyzes monthly spending
-- Calculates total, average, highest, and lowest expenses
+- Calculates total, average, highest, and lowest expenses    
 - Creates bar charts, line charts, and pie charts
      
 ## Technologies Used
